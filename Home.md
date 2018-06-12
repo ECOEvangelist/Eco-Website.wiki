@@ -2,7 +2,7 @@
 Here you will find some common information about the platform!
 If this information doesn't answer your questions, use your best tool, Google!
 
-Get involved in our slack channel: 
+Get involved in our slack channel: https://join.slack.com/t/ecoafrica/shared_invite/enQtMzgxMTU1MzU0MTE4LTg2OTQwZmMyMTk1MWVhNjllYTU1MWZjNDU4MDA2MDQ3ZWM4YTMyOGJkM2UxNGM2NTRiM2VmYmFmYjJjMWUxYzA 
 
 ## What technologies are we using for making the website?
 **Web stack (LAMP)**
@@ -17,11 +17,11 @@ Get involved in our slack channel:
 * JS libary (Jquery, React) - still thinking about this one!
 
 **Back end**
-* PHP
-* Amazon Web Services Hybrid : https://aws.amazon.com/enterprise/hybrid/ (for cloud infrastructure & local back ups)
+* PHP (used with Drupal)
+* Amazon Web Services Hybrid : https://aws.amazon.com/enterprise/hybrid/ (For cloud infrastructure & local back ups)
 
 **Content Management System**
-* Drupal more here: https://www.drupal.com/product/web-content-management
+* Drupal, more here: https://www.drupal.com/product/web-content-management
 
 **AI & Machine Learning (further down the line)**
 * TensorFlow
