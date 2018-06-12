@@ -1,5 +1,6 @@
 # Welcome to the Eco Website wiki!
 Here you will find some common information about the platform!
+If this information doesn't answer your questions, use your best tool, Google!
 
 ## What technologies are we using for making the website?
 **Web stack (LAMP)**
@@ -24,8 +25,8 @@ Here you will find some common information about the platform!
 * TensorFlow
 
 ## Project Management
-**Agile tools**
-
+**Agile tools & Methodologies**
+* SCRUM methodology, see here: https://www.atlassian.com/agile/scrum
 
 ## Generic Road Map
 **Set up phase**
