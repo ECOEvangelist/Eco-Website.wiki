@@ -15,6 +15,7 @@ Here you will find some common information about the platform!
 
 **Back end**
 * PHP
+* Amazon Web Services
 
 **Content Management System**
 * Drupal more here: https://www.drupal.com/product/web-content-management
@@ -22,9 +23,13 @@ Here you will find some common information about the platform!
 **AI & Machine Learning (further down the line)**
 * TensorFlow
 
+## Project Management
+**Agile tools**
+
+
 ## Generic Road Map
 **Set up phase**
-* Construct a good foundation for the Eco Website, making sure all best practices are followed. And that code can be easily maintained in the future. Using Object Oriented code for the best reuse.
+* Construct a good foundation for the Eco Website, making sure all best practices are followed. And that code can be easily maintained in the future. Using Object Oriented code for the best reuse. And also being GDPR compliant
 
 **Phase 1**
 * Allow users to sign up, post content, and share content
