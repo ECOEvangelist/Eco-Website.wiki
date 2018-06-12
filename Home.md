@@ -24,4 +24,7 @@ Here you will find some common information about the platform!
 
 ## Generic Road Map
 **Set up phase**
-* Construct a good foundation for the Eco Website, making sure all best practices are followed. And that code can be easily maintained in the future
+* Construct a good foundation for the Eco Website, making sure all best practices are followed. And that code can be easily maintained in the future. Using Object Oriented code for the best reuse.
+
+**Phase 1**
+* Allow users to sign up, post content, and share content
