@@ -23,7 +23,7 @@ Get involved in our slack channel: https://join.slack.com/t/ecoafrica/shared_inv
 **Content Management System**
 * Drupal, more here: https://www.drupal.com/product/web-content-management
 
-** Version Control **
+**Version Control**
 * Git (version control software)
 * GitHub (To store code)
 
