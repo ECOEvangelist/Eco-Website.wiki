@@ -33,4 +33,4 @@ If this information doesn't answer your questions, use your best tool, Google!
 * Construct a good foundation for the Eco Website, making sure all best practices are followed. And that code can be easily maintained in the future. Using Object Oriented code for the best reuse. And also being GDPR compliant
 
 **Phase 1**
-* Allow users to sign up, post content, and share content
+* Allow users to sign up (need to define user types), post content (define what content users can post), and share content (how do users post content, and make sure it's legitimate?)
