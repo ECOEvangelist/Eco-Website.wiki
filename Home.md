@@ -21,3 +21,7 @@ Here you will find some common information about the platform!
 
 **AI & Machine Learning (further down the line)**
 * TensorFlow
+
+## Generic Road Map
+**Set up phase**
+* Construct a good foundation for the Eco Website, making sure all best practices are followed. And that code can be easily maintained in the future
