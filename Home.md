@@ -2,6 +2,8 @@
 Here you will find some common information about the platform!
 If this information doesn't answer your questions, use your best tool, Google!
 
+Get involved in our slack channel: 
+
 ## What technologies are we using for making the website?
 **Web stack (LAMP)**
 * Linux
@@ -27,6 +29,11 @@ If this information doesn't answer your questions, use your best tool, Google!
 ## Project Management
 **Agile tools & Methodologies**
 * SCRUM methodology, see here: https://www.atlassian.com/agile/scrum
+* Trello
+* Continuous Development: https://www.gocd.org/why-gocd/ 
+
+## Payment
+Paypal
 
 ## Generic Road Map
 **Set up phase**
