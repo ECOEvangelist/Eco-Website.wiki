@@ -18,7 +18,7 @@ Get involved in our slack channel:
 
 **Back end**
 * PHP
-* Amazon Web Services
+* Amazon Web Services Hybrid : https://aws.amazon.com/enterprise/hybrid/ (for cloud infrastructure & local back ups)
 
 **Content Management System**
 * Drupal more here: https://www.drupal.com/product/web-content-management
@@ -33,11 +33,16 @@ Get involved in our slack channel:
 * Continuous Development: https://www.gocd.org/why-gocd/ 
 
 ## Payment
-Paypal
+* Paypal
+* Crypto Payments
 
 ## Generic Road Map
 **Set up phase**
-* Construct a good foundation for the Eco Website, making sure all best practices are followed. And that code can be easily maintained in the future. Using Object Oriented code for the best reuse. And also being GDPR compliant
+* Construct a good foundation for the Eco Website, making sure all best practices are followed. And that code can be easily maintained in the future. Using Object Oriented code for the best reuse. And also being GDPR compliant.
+* Implement advertising opportunities, for revenue
+
+**Apply for funding after proof of concept**
+* After intial concept has been realised, we need funding to continue. Revenue will come from ads, subscriptions, and licensing
 
 **Phase 1**
 * Allow users to sign up (need to define user types), post content (define what content users can post), and share content (how do users post content, and make sure it's legitimate?)
