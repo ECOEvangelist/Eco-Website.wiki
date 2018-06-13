@@ -36,6 +36,10 @@ Get involved in our slack channel: https://join.slack.com/t/ecoafrica/shared_inv
 * Trello
 * Continuous Development: https://www.gocd.org/why-gocd/ 
 
+##Communication
+* Slack
+* Public chat service (for devs that aren't on the team, but still wish to contribute) 
+
 ## Payment
 * Paypal
 * Crypto Payments
