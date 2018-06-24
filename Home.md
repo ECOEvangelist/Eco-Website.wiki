@@ -18,6 +18,8 @@ Get involved in our slack channel: https://join.slack.com/t/ecoafrica/shared_inv
 
 **Back end**
 * PHP (used with Drupal)
+* Composer
+* Symfony
 * Amazon Web Services Hybrid : https://aws.amazon.com/enterprise/hybrid/ (For cloud infrastructure & local back ups)
 
 **Content Management System**
