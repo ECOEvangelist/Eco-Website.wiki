@@ -22,6 +22,9 @@ Get involved in our slack channel: https://join.slack.com/t/ecoafrica/shared_inv
 * Symfony
 * Amazon Web Services Hybrid : https://aws.amazon.com/enterprise/hybrid/ (For cloud infrastructure & local back ups)
 
+**Testing & automation**
+* Gulp
+
 **Content Management System**
 * Drupal, more here: https://www.drupal.com/product/web-content-management
 
