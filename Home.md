@@ -28,8 +28,9 @@ Get involved in our slack channel: https://join.slack.com/t/ecoafrica/shared_inv
 **DevOps**
 * Jenkins
 * Docker
+* Puppet (Delivery)
 
-**Content Management System**
+**Content Management System (CMS)**
 * Drupal, more here: https://www.drupal.com/product/web-content-management
 
 **Version Control**
