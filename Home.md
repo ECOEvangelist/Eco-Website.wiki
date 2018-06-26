@@ -55,6 +55,7 @@ Get involved in our slack channel: https://join.slack.com/t/ecoafrica/shared_inv
 * Freshbooks (Accounting)
 
 ## Payment
+* Stripe
 * Paypal
 * Crypto Payments
 
