@@ -25,6 +25,10 @@ Get involved in our slack channel: https://join.slack.com/t/ecoafrica/shared_inv
 **Testing & automation**
 * Gulp
 
+**DevOps**
+* Jenkins
+* Docker
+
 **Content Management System**
 * Drupal, more here: https://www.drupal.com/product/web-content-management
 
