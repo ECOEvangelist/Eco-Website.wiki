@@ -14,19 +14,19 @@ Get involved in our slack channel: https://join.slack.com/t/ecoafrica/shared_inv
 **Front end**
 * HTML & CSS
 * SASS (Better styling)
-* JS libary (Jquery, React) - still thinking about this one!
+* JS libary (Jquery, React)
 
 **Back end**
 * PHP (used with Drupal)
-* Composer
-* Symfony
+* Composer (Dependency manager)
+* Symfony (PHP Framework)
 * Amazon Web Services Hybrid : https://aws.amazon.com/enterprise/hybrid/ (For cloud infrastructure & local back ups)
 
 **Testing & automation**
 * Gulp
 
 **DevOps**
-* Jenkins
+* Jenkins (Continuous Development/ Integration)
 * Docker (Code containers)
 * Puppet (Delivery)
 
