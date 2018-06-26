@@ -50,6 +50,10 @@ Get involved in our slack channel: https://join.slack.com/t/ecoafrica/shared_inv
 * Slack
 * Public chat service (for devs that aren't on the team, but still wish to contribute) 
 
+## Business
+* Salesforce (Customer Relationship Management)
+* Freshbooks (Accounting)
+
 ## Payment
 * Paypal
 * Crypto Payments
