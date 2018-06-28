@@ -24,6 +24,7 @@ Get involved in our slack channel: https://join.slack.com/t/ecoafrica/shared_inv
 
 **Testing & automation**
 * Gulp
+* Katalon (full testing suite)
 
 **DevOps**
 * Jenkins (Continuous Development/ Integration)
